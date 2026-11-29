@@ -1,0 +1,37 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "caprover",
+  "version": "0.1.0",
+  "description": "Read CapRover app config, logs and project health, and change app config safely (plan, confirm, apply with automatic rollback) through the CapRover MCP server.",
+  "author": {
+    "name": "minhvip08",
+    "url": "https://github.com/minhvip08"
+  },
+  "keywords": [
+    "caprover",
+    "mcp",
+    "devops",
+    "docker",
+    "logs",
+    "deploy"
+  ],
+  "skills": "./skills",
+  "userConfig": {
+    "mcp_url": {
+      "type": "string",
+      "title": "CapRover MCP URL",
+      "description": "Streamable HTTP endpoint of your deployed CapRover MCP server, e.g. https://caprover-mcp.example.com/mcp",
+      "required": true
+    },
+    "mcp_token": {
+      "type": "string",
+      "title": "Your CapRover MCP token",
+      "description": "Your personal bearer token from the server's MCP_AUTH_TOKENS (or the shared MCP_AUTH_TOKEN)",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "homepage": "https://github.com/minhvip08/caprover-mcp",
+  "repository": "https://github.com/minhvip08/caprover-mcp",
+  "license": "MIT"
+}

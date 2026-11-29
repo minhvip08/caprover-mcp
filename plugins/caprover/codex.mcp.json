@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "caprover": {
+      "type": "http",
+      "url": "https://caprover-mcp.example.com/mcp",
+      "bearer_token_env_var": "CAPROVER_MCP_TOKEN",
+      "tool_timeout_sec": 600
+    }
+  }
+}

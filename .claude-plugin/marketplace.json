@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "caprover-mcp",
+  "description": "CapRover MCP server and skills for Claude Code",
+  "owner": {
+    "name": "minhvip08",
+    "url": "https://github.com/minhvip08"
+  },
+  "plugins": [
+    {
+      "name": "caprover",
+      "source": "./plugins/caprover",
+      "description": "Read CapRover config and logs, audit projects, change config safely with automatic rollback",
+      "keywords": [
+        "caprover",
+        "mcp",
+        "devops",
+        "logs"
+      ]
+    }
+  ]
+}

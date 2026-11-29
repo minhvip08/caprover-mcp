@@ -1,0 +1,37 @@
+{
+  "name": "caprover",
+  "version": "0.1.0",
+  "description": "Read CapRover app config, logs and project health, and change app config safely (plan, confirm, apply with automatic rollback) through the CapRover MCP server.",
+  "author": {
+    "name": "minhvip08",
+    "url": "https://github.com/minhvip08"
+  },
+  "keywords": [
+    "caprover",
+    "mcp",
+    "devops",
+    "docker",
+    "logs",
+    "deploy"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./codex.mcp.json",
+  "interface": {
+    "displayName": "CapRover",
+    "shortDescription": "Read config and logs, change CapRover apps safely",
+    "longDescription": "Inspect CapRover apps grouped by project, read runtime and build logs, troubleshoot failing apps, and change env vars, instance counts and ports with a plan/confirm/apply flow that backs up, verifies and rolls back automatically.",
+    "developerName": "minhvip08",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Show my CapRover apps by project and anything that looks wrong"
+    ],
+    "websiteURL": "https://github.com/minhvip08/caprover-mcp"
+  },
+  "homepage": "https://github.com/minhvip08/caprover-mcp",
+  "repository": "https://github.com/minhvip08/caprover-mcp",
+  "license": "MIT"
+}

@@ -1,0 +1,18 @@
+[project]
+name = "caprover-mcp"
+version = "0.1.0"
+description = "MCP server for CapRover: read config and logs, change config safely"
+requires-python = ">=3.14"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.pycodestyle]
+max-line-length = 120

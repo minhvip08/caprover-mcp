@@ -1,0 +1,20 @@
+{
+  "name": "caprover-mcp",
+  "interface": {
+    "displayName": "CapRover MCP"
+  },
+  "plugins": [
+    {
+      "name": "caprover",
+      "source": {
+        "source": "local",
+        "path": "./plugins/caprover"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

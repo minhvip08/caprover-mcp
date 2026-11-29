@@ -1,0 +1,13 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+# CapRover backups and token caches contain secrets
+captain.json
+config-captain.json*
+token.json
+backups/
+
+# Private deployment notes for this machine (server names, domains)
+GUIDE.md
