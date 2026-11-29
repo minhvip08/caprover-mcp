@@ -1,6 +1,6 @@
 {
   "name": "caprover",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Read CapRover app config, logs and project health, and change app config safely (plan, confirm, apply with automatic rollback) through the CapRover MCP server.",
   "author": {
     "name": "minhvip08",
